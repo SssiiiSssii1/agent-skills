@@ -1,6 +1,6 @@
 # Agent Skills
 
-A curated collection of **20 reusable skills for AI coding agents**, in the portable
+A curated collection of **22 reusable skills for AI coding agents**, in the portable
 `SKILL.md` format. Drop a skill folder into your agent's skills directory and the agent
 gains that workflow: test-driven development, systematic debugging, deep-module design,
 NestJS expertise, and more.
@@ -56,6 +56,19 @@ Codex, and any other agent that supports the `SKILL.md` convention.
 | [`nestjs-data`](skills/nestjs-data/) | Persistence with `@nestjs/drizzle` and `@nestjs/typeorm`: registration, injection, migrations, transactions, concurrent writes | Adding or changing a database layer |
 | [`nestjs-testing`](skills/nestjs-testing/) | Unit, service and e2e tests: `Test.createTestingModule`, mocking guards, Supertest, test databases, Vitest/Jest | Writing, running or fixing tests |
 | [`nestjs-production`](skills/nestjs-production/) | Production checklist: config validation, structured logs, observability, health checks, rate limiting, OpenAPI, graceful shutdown | Preparing an app for production |
+
+### NestJS engineering judgment (original to this repository)
+
+Distilled from Kamil Myśliwiec's documented design philosophy - see
+[docs/ATTRIBUTION.md](docs/ATTRIBUTION.md) for sources and the
+`[Direct]` / `[Inference]` labels kept in each skill. These two govern
+*reasoning* (whether to add structure, how to migrate); the skills above
+remain the source of concrete NestJS implementation guidance.
+
+| Skill | What it does | Use it when |
+| ----- | ------------ | ----------- |
+| [`nestjs-architecture-decisions`](skills/nestjs-architecture-decisions/) | Decision workflow for significant NestJS choices: complexity ledger, deviation criteria, signals for when structure is justified | Adding a layer/abstraction, splitting modules, choosing scope/adapter/CQRS/microservices, or departing from a convention |
+| [`nestjs-safe-evolution`](skills/nestjs-safe-evolution/) | Safe evolution of existing apps: installed-version inventory, source-to-target migration path, breaking-change analysis, incremental slices, deprecation | Upgrading NestJS/packages/tooling or changing a released contract |
 
 ## Requirements
 

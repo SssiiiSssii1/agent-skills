@@ -1,7 +1,8 @@
 # Attribution
 
-All skills in this repository come from upstream collections under the MIT license.
+Most skills in this repository come from upstream collections under the MIT license.
 Content is preserved as published by the upstream authors, with the noted exceptions.
+The two skills in the last section below are original to this repository.
 
 ## Superpowers
 
@@ -39,6 +40,28 @@ Content is preserved as published by the upstream authors, with the noted except
   nestjs-production, nestjs-testing
 - **Modifications:** the installer metadata dotfile `.nestjs-skills` was removed from
   each skill directory. Skill content is unchanged.
+
+## NestJS engineering-judgment skills (original to this repository)
+
+- **Included skills:** nestjs-architecture-decisions, nestjs-safe-evolution
+- **License:** MIT, Copyright (c) 2026 SssiiiSssii1 (see `LICENSE`)
+- **Origin:** written for this repository, distilled in original wording from
+  research into Kamil Myśliwiec's documented NestJS design philosophy:
+  https://github.com/SssiiiSssii1/nestjs-creator-research/blob/main/research.md
+  (especially section 2, "His Engineering Philosophy: Seven Recurring
+  Principles"), and the primary sources that research cites. No upstream
+  skill text is copied; links to relevant primary sources are kept in each
+  skill's "Attribution guardrails" section.
+- **Labels preserved:** the research distinguishes `[Direct]` statements,
+  `[Design rationale]`, `[Inference]` interpretations and `[Others]` opinions.
+  The skills keep those labels where they cite a claim, do not present an
+  inference as a direct statement, do not attribute other people's opinions
+  to Kamil, and mark their own workflows/recommendations as this
+  repository's - not his.
+- **Relationship to the NestJS agent skills above:** these skills govern
+  architectural reasoning and migration strategy only. Concrete NestJS
+  implementation guidance remains with the upstream skills listed in the
+  "NestJS agent skills" section, which they reference by ID.
 
 ## Excluded skills
 
