@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every skill has a SKILL.md
+        run: |
+          missing=0
+          for dir in skills/*/; do
+            if [ ! -f "$dir/SKILL.md" ]; then
+              echo "missing SKILL.md in $dir"
+              missing=1
+            fi
+          done
+          exit $missing
+      - name: Count skills
+        run: echo "skills: $(find skills -maxdepth 2 -name SKILL.md | wc -l)"
