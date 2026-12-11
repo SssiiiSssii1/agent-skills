@@ -1,9 +1,13 @@
 # Agent Skills
 
-A curated collection of **22 reusable skills for AI coding agents**, in the portable
+A curated collection of **14 reusable skills for AI coding agents**, in the portable
 `SKILL.md` format. Drop a skill folder into your agent's skills directory and the agent
 gains that workflow: test-driven development, systematic debugging, deep-module design,
-NestJS expertise, and more.
+and more.
+
+The NestJS skills that used to live here now have their own repo:
+[nestjs-agent-skills](https://github.com/SssiiiSssii1/nestjs-agent-skills) - the 6 official
+NestJS skills plus `nestjs-architecture-decisions` and `nestjs-safe-evolution`.
 
 Skills are plain Markdown instructions with optional supporting files (references,
 scripts, templates) - no runtime, no lock-in. They work with OpenCode, Claude Code,
@@ -18,7 +22,7 @@ Codex, and any other agent that supports the `SKILL.md` convention.
 - **They're focused.** The agent only loads a skill when it's relevant, so skills don't
   bloat every prompt.
 - **They're battle-tested.** Sourced from well-known public skill collections
-  (Superpowers, Matt Pocock's skills, the official NestJS agent skills) and used daily.
+  (Superpowers and Matt Pocock's skills) and used daily.
 
 ## Available skills
 
@@ -46,37 +50,13 @@ Codex, and any other agent that supports the `SKILL.md` convention.
 | [`grill-with-docs`](skills/grill-with-docs/) | Grilling + domain-modeling combined: interviews you and writes the docs as you go | You want docs produced from the grilling |
 | [`pr`](skills/pr/) | A PR-body template that's fast to review, with a menu of visuals (trees, Mermaid, diffs) | Writing a pull request body |
 
-### NestJS (official NestJS agent skills)
-
-| Skill | What it does | Use it when |
-| ----- | ------------ | ----------- |
-| [`nestjs`](skills/nestjs/) | Framework basics: CLI project start, layout, module system, docs map, mistakes agents make | Creating or extending a NestJS app |
-| [`nestjs-feature`](skills/nestjs-feature/) | Endpoints done right: modules/controllers/services, validation (Zod, class-validator), status codes, versioning, SSE | Adding or changing HTTP endpoints |
-| [`nestjs-auth`](skills/nestjs-auth/) | First-party authentication/authorization: sessions, bearer tokens, API keys, `@Public()`, `@Can()` policies, timing-safe password checks | Adding auth to a NestJS app |
-| [`nestjs-data`](skills/nestjs-data/) | Persistence with `@nestjs/drizzle` and `@nestjs/typeorm`: registration, injection, migrations, transactions, concurrent writes | Adding or changing a database layer |
-| [`nestjs-testing`](skills/nestjs-testing/) | Unit, service and e2e tests: `Test.createTestingModule`, mocking guards, Supertest, test databases, Vitest/Jest | Writing, running or fixing tests |
-| [`nestjs-production`](skills/nestjs-production/) | Production checklist: config validation, structured logs, observability, health checks, rate limiting, OpenAPI, graceful shutdown | Preparing an app for production |
-
-### NestJS engineering judgment (original to this repository)
-
-Distilled from Kamil Myśliwiec's documented design philosophy - see
-[docs/ATTRIBUTION.md](docs/ATTRIBUTION.md) for sources and the
-`[Direct]` / `[Inference]` labels kept in each skill. These two govern
-*reasoning* (whether to add structure, how to migrate); the skills above
-remain the source of concrete NestJS implementation guidance.
-
-| Skill | What it does | Use it when |
-| ----- | ------------ | ----------- |
-| [`nestjs-architecture-decisions`](skills/nestjs-architecture-decisions/) | Decision workflow for significant NestJS choices: complexity ledger, deviation criteria, signals for when structure is justified | Adding a layer/abstraction, splitting modules, choosing scope/adapter/CQRS/microservices, or departing from a convention |
-| [`nestjs-safe-evolution`](skills/nestjs-safe-evolution/) | Safe evolution of existing apps: installed-version inventory, source-to-target migration path, breaking-change analysis, incremental slices, deprecation | Upgrading NestJS/packages/tooling or changing a released contract |
-
 ## Requirements
 
 - **An agent that supports skills** - OpenCode, Claude Code, Codex, or anything that
   reads `SKILL.md` files.
 - **No runtime dependencies** for the skills themselves. Some skills reference tools you
-  may already use: `git` (worktrees skill), `node`/`bash` (brainstorming's optional visual
-  companion scripts), and the NestJS packages named in the NestJS skills' reference docs.
+  may already use: `git` (worktrees skill) and `node`/`bash` (brainstorming's optional visual
+  companion scripts).
 
 ## Installation
 
@@ -117,7 +97,6 @@ Example prompts:
 ```text
 @brainstorming I want a CLI that diffs two Excel files
 @systematic-debugging my test suite hangs after the third integration test
-@nestjs-feature add a PATCH /notes/:id endpoint with Zod validation
 ```
 
 ## Contributing

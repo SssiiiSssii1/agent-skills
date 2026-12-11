@@ -15,14 +15,6 @@ holders by part:
   skills/grill-with-docs, skills/pr:
   Copyright (c) 2026 Matt Pocock (https://github.com/mattpocock/skills)
 
-- skills/nestjs, skills/nestjs-auth, skills/nestjs-data, skills/nestjs-feature,
-  skills/nestjs-production, skills/nestjs-testing:
-  Copyright (c) 2026-present Kamil Mysliwiec (https://github.com/nestjs/agent-skills)
-
-- skills/nestjs-architecture-decisions, skills/nestjs-safe-evolution:
-  Copyright (c) 2026 SssiiiSssii1 (original to this repository; see
-  docs/ATTRIBUTION.md for philosophical grounding and sources)
-
 - Repository documentation and packaging:
   Copyright (c) 2026 SssiiiSssii1
 
